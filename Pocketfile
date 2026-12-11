@@ -1,0 +1,7 @@
+import do
+  remote github: "skinnyjames/hptest_dep_leaf"
+end
+
+export DepMid do
+  entrypoint "src/dep_mid.rb"
+end
